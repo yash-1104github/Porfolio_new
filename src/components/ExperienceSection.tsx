@@ -12,20 +12,20 @@ import { motion } from "framer-motion";
 const ExperienceSection = () => {
   const experiences = [
   {
-    company: "TatvaOps",
+    company: "TatvaOps Pvt Ltd",
     role: "Software Developer",
     duration: "January 2026 - Present",
     location: "Bangalore, India",
     achievements: [
-      "Leading the frontend development for the project management platform, revamped milestone functionality reducing manual work by 40% and added 25+ master tables in the admin dashboard each handling 200+ rows of data.",
-      "Built a quote form used by 200+ vendors with new features like reviews & ratings, role based project workflow, multiple payment methods, and multi vendor selection increasing user satisfaction by 45%.",
-      "Integrated Google Analytics for vendor lead tracking and implemented SEO friendly metadata and sitemaps, resulting in a 50% growth in platform traffic.",
-      "Worked with Next.js, React, TypeScript, MongoDB, Redux, Tailwind CSS, and Cursor AI to build scalable frontend systems.",
+      "Leading the Frontend of the project management team, revamped the UI of the platform with modern design and shipped 57+ new features in production. Work on the Internal Dashboard built 45+ metadata table, 21+ features",
+      "Build 20+ dynamic forms and generate PDFs through a platform used by 350+ users, adding Gemini AI in milestone generations, completed integration of multiple payment methods offline, online using razorpay",
+      "Implement pagination & caching & filtering to decrease latency resulting in average response time under 0.4 sec. Improved security by adding access and refresh jwt token storing in browser cookies",
+      "Added Metadata, sitemaps, keywords increase SEO score from 74 to 98. Integrate Google Analytics & Google Search console to track users. Used Next.js, React, Typescript, MongoDB, Redux, Cursor AI for debugging"
     ],
   },
   {
     company: "Material Depot",
-    role: "Software Developer",
+    role: "Software Developer Intern",
     duration: "June 2025 - September 2025",
     location: "Bangalore, India",
     achievements: [
@@ -37,7 +37,7 @@ const ExperienceSection = () => {
   },
   {
     company: "OctaNet Pvt Ltd",
-    role: "Web Developer",
+    role: "Web Developer Intern",
     duration: "May 2024 - July 2024",
     location: "Remote",
     achievements: [
