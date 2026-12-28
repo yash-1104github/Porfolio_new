@@ -100,22 +100,23 @@ const HeroSection = () => {
             className="w-full mx-auto space-y-6"
           >
             <div className="text-base md:text-xl leading-normal md:leading-relaxed flex-1 justify-around text-justify px-4 font-normal">
-              Hello World! I'm Yash Gupta with {" "}
-              <span className="text-black font-semibold">8</span> months of
-              experience as a Software Developer, have experience working in
-              Agile methodology with daily stand ups. Worked in{" "}
-              <span className="text-black font-semibold">Frontend </span> and{" "}
-              <span className="text-black font-semibold">Backend, </span>{" "}
-              <span className="text-black font-semibold">DevOps</span>{" "}
-              technologies with solid understanding of networking and operating
-              systems Linux and Windows.{" "}
+              Hello World! I'm Yash Gupta, a{" "}
+              <span className="text-black font-semibold">Software Engineer</span>{" "}
+              with{" "}
+              <span className="text-black font-semibold">1+ years</span> building{" "}
+              <span className="text-black font-semibold">microservices</span>,{" "}
+              <span className="text-black font-semibold">REST APIs</span>, and{" "}
+              <span className="text-black font-semibold">modern frontend pages</span>.
+              Lead a team of{" "}
+              <span className="text-black font-semibold">6+ people</span> building
+              scalable systems.{" "}
               <span className="text-black font-semibold">
                 Open Source contributor
               </span>{" "}
-              in organisation{" "}
-              <span className="text-black font-semibold">Evu,</span> {" "}
+              in Indian and international organizations including{" "}
+              <span className="text-black font-semibold">Evu,</span>{" "}
               <span className="text-black font-semibold">EnCiv,</span>{" "}
-              <span className="text-black font-semibold">GreenStand </span>and more.
+              <span className="text-black font-semibold">GreenStand</span> and more.
             </div>
           </motion.div>
 
