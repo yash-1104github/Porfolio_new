@@ -9,44 +9,113 @@ import {
 } from "@/components/ui/card";
 import { motion } from "framer-motion";
 
+const Bold = ({ children }: { children: React.ReactNode }) => (
+  <span className="font-semibold text-foreground">{children}</span>
+);
+
 const ExperienceSection = () => {
   const experiences = [
-  {
-    company: "TatvaOps Pvt Ltd",
-    role: "Software Developer",
-    duration: "January 2026 - Present",
-    location: "Bangalore, India",
-    achievements: [
-      "Leading the Frontend of the project management team, revamped the UI of the platform with modern design and shipped 57+ new features in production. Work on the Internal Dashboard built 45+ metadata table, 21+ features",
-      "Build 20+ dynamic forms and generate PDFs through a platform used by 350+ users, adding Gemini AI in milestone generations, completed integration of multiple payment methods offline, online using razorpay",
-      "Implement pagination & caching & filtering to decrease latency resulting in average response time under 0.4 sec. Improved security by adding access and refresh jwt token storing in browser cookies",
-      "Added Metadata, sitemaps, keywords increase SEO score from 74 to 98. Integrate Google Analytics & Google Search console to track users. Used Next.js, React, Typescript, MongoDB, Redux, Cursor AI for debugging"
-    ],
-  },
-  {
-    company: "Material Depot",
-    role: "Software Developer Intern",
-    duration: "June 2025 - September 2025",
-    location: "Bangalore, India",
-    achievements: [
-      "Developed static and dynamic pages and integrated TanStack Query with server side rendering, decreasing data load time by 60% and improving Lighthouse performance by 38%.",
-      "Revamped the product dashboard used for managing 10,000+ items in the data entry pipeline by automating validation workflows with intelligent warnings, error detection, and data comparison systems reducing manual work by 55%.",
-      "Improved procurement automation by redesigning product availability checks, removing manual vendor and warehouse selection and speeding workflows by 40%.",
-      "Built scalable multi role form systems for Customer, Sales, and Retailer with permission-based logic used by 1,500+ users improving team operations by 33%.",
-    ],
-  },
-  {
-    company: "OctaNet Pvt Ltd",
-    role: "Web Developer Intern",
-    duration: "May 2024 - July 2024",
-    location: "Remote",
-    achievements: [
-      "Led development of applications to retrieve and display information about books and comics using Axios for API fetching and Context API for state management.",
-      "Collaborated with the testing team to perform API testing using Postman for multiple scenarios achieving a 91% successful test coverage.",
-      "Participated in code reviews and engineering discussions while working with AWS server instances, REST APIs, React, JavaScript, and Material UI.",
-    ],
-  },
-];
+    {
+      company: "TatvaOps",
+      role: "Software Developer",
+      duration: "January 2026 - Present",
+      location: "Bengaluru, India",
+      achievements: [
+        <>
+          Owned the end-to-end interface of multiple platforms with modern
+          design and layouts, cumulative <Bold>74+</Bold> pages.{" "}
+          <Bold>Shipped</Bold> more than <Bold>21+</Bold> production-grade
+          features for the application. Built <Bold>50+</Bold> pages dynamic PDF
+          generation feature, <Bold>Payment Integration</Bold>,{" "}
+          <Bold>Central Cabinet</Bold>, <Bold>Video call</Bold> and more.
+        </>,
+        <>
+          Achieved Google Search rank average position from{" "}
+          <Bold>6.8 to 3.2</Bold> in <Bold>4 months</Bold> duration and
+          achieved overall <Bold>96 SEO</Bold> score, Lighthouse score from{" "}
+          <Bold>85 to 99</Bold> in <Bold>100+ pages</Bold> across platforms.
+        </>,
+        <>
+          Worked on <Bold>10</Bold> different microservice-architecture backend
+          repositories, building APIs and designing DB schemas for different
+          services integrated across <Bold>8+</Bold> real-time products having{" "}
+          <Bold>4,000+</Bold> active users.
+        </>,
+        <>
+          Developed application with modern frontend optimization techniques,
+          i.e. <Bold>Infinite scrolling</Bold>, <Bold>cache</Bold>,{" "}
+          <Bold>Filtering</Bold>, <Bold>Virtualization</Bold>,{" "}
+          <Bold>Pagination</Bold> resulting in better user experience and
+          increased active user engagement time from{" "}
+          <Bold>1.67 min to 4.15 min</Bold>.
+        </>,
+        <>
+          Improved security by setting auth tokens in cookies instead of local
+          storage. Built a central shared library for frontend UI components
+          used across platforms. Resolved <Bold>57+</Bold> production bugs and{" "}
+          <Bold>658+</Bold> staging bugs.
+        </>,
+      ],
+    },
+    {
+      company: "Material Depot",
+      role: "Software Developer",
+      duration: "June 2025 - November 2025",
+      location: "Bengaluru, India",
+      achievements: [
+        <>
+          Worked on developing modern frontend pages i.e. product detail page,
+          product view page, payment, header, footer component cumulative{" "}
+          <Bold>25+ pages</Bold> and <Bold>100+</Bold> components integrated
+          with <Bold>TanStack Query</Bold> to achieve{" "}
+          <Bold>server side rendering</Bold>.
+        </>,
+        <>
+          Successfully achieved on average load time of pages under{" "}
+          <Bold>0.68 sec from 1.2 sec</Bold> using Next.js optimization image
+          delivery, long lived cache added page titles, descriptions, canonical
+          URLs.
+        </>,
+        <>
+          <Bold>Revamped data entry pipeline</Bold> impacting{" "}
+          <Bold>200+</Bold> forms by automating validation workflows and
+          relevant warning messages, error detection and data comparison
+          through <Bold>AI Agent</Bold> models, reduce manual rechecking time
+          from <Bold>30 min to 5 min</Bold>.
+        </>,
+        <>
+          Improved procurement automation by redesigning product availability
+          checks and removing manual vendor and warehouse selections, speeding
+          up workflows time <Bold>45%</Bold> reduce sales people work time.
+        </>,
+        <>
+          Developed scalable multi-role form systems for customers, sales, and
+          retailers with permission-based logic used by{" "}
+          <Bold>sales, operation, marketing</Bold> teams.
+        </>,
+      ],
+    },
+    {
+      company: "Octanet",
+      role: "Software Developer",
+      duration: "May 2024 - July 2024",
+      location: "Remote, India",
+      achievements: [
+        <>
+          Joined a team to build applications that retrieve information about
+          various genres of books, comics, and movies, and revamped the code
+          using Next.js for faster reload, resulting in a{" "}
+          <Bold>77%</Bold> traffic increase and achieving{" "}
+          <Bold>95% SEO</Bold> score.
+        </>,
+        <>
+          Added <Bold>CI/CD pipeline</Bold> scripts to automate the build
+          process, resulting in <Bold>40%</Bold> fewer build errors; used{" "}
+          <Bold>Docker</Bold> to containerize.
+        </>,
+      ],
+    },
+  ];
 
 
   return (
@@ -89,21 +158,21 @@ const ExperienceSection = () => {
                 <CardHeader>
                   <div className="flex flex-col md:flex-row text-justify md:items-center justify-around md:justify-between gap-4">
                     <div>
-                      <CardTitle className="text-xl md:text-2xl text-primary mb-2">
+                      <CardTitle className="text-xl md:text-2xl text-primary mb-2 italic">
                         {exp.company}
                       </CardTitle>
-                      <CardDescription className="text-lg font-semibold flex-1 text-foreground">
+                      <CardDescription className="text-lg font-bold italic flex-1 text-foreground">
                         {exp.role}
                       </CardDescription>
                     </div>
                     <div className="flex flex-col gap-2 text-sm text-muted-foreground">
                       <div className="flex items-center gap-2">
                         <Calendar size={16} />
-                        <span>{exp.duration}</span>
+                        <span className="font-bold text-foreground">{exp.duration}</span>
                       </div>
                       <div className="flex items-center gap-2">
                         <MapPin size={16} />
-                        <span>{exp.location}</span>
+                        <span className="italic">{exp.location}</span>
                       </div>
                     </div>
                   </div>
